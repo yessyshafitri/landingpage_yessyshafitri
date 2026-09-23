@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yessy Shafitri — Portofolio</title>
+<meta name="description" content="Portofolio Yessy Shafitri, Mahasiswa Sistem Informasi Universitas Negeri Semarang — jaringan komputer, UI/UX, dan strategi bisnis digital.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230F1B15%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 font-family=%22monospace%22 fill=%22%238FD9B6%22 text-anchor=%22middle%22>Y</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#beranda" class="nav-mark">YS<span class="nav-mark-dot"></span></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#beranda" data-nav="beranda">Beranda</a>
+      <a href="#projek" data-nav="projek">Projek</a>
+      <a href="#resume" data-nav="resume">Resume</a>
+      <a href="#kontak" data-nav="kontak">Kontak</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ===== HERO ===== -->
+  <section id="beranda" class="hero">
+    <canvas id="net-canvas" class="net-canvas"></canvas>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-kicker">Sistem Informasi · Universitas Negeri Semarang</p>
+        <h1 class="hero-name">Yessy<br>Shafitri</h1>
+        <p class="hero-lede">
+          Merancang sistem dan strategi yang menghubungkan teknologi dengan bisnis —
+          dari jaringan komputer, basis data, hingga UI/UX dan pemasaran digital.
+        </p>
+        <div class="hero-actions">
+          <a href="#projek" class="btn btn-solid">Lihat projek</a>
+          <a href="#kontak" class="btn btn-ghost">Hubungi saya</a>
+        </div>
+        <div class="hero-meta">
+          <a href="tel:085643939116" class="hero-meta-item">
+            <span class="hero-meta-label">Telepon</span>
+            <span class="hero-meta-value">0856&#8209;4393&#8209;9116</span>
+          </a>
+          <a href="mailto:yessyshafitri11@students.unnes.ac.id" class="hero-meta-item">
+            <span class="hero-meta-label">Email</span>
+            <span class="hero-meta-value">yessyshafitri11@students.unnes.ac.id</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <svg class="hero-photo-frame" viewBox="0 0 280 340" aria-hidden="true">
+          <rect x="1" y="1" width="278" height="338" rx="4" fill="none" stroke="var(--line-bright)" stroke-width="1"/>
+        </svg>
+        <div class="hero-photo-inner">
+      <img src="foto.jpg" alt="Foto Yessy" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+        <span class="hero-photo-tag">node/01</span>
+      </div>
+    </div>
+    <a href="#tentang" class="scroll-cue" aria-label="Gulir ke bawah">
+      <span class="scroll-cue-line"></span>
+      <span class="scroll-cue-text">scroll</span>
+    </a>
+  </section>
+
+  <!-- ===== TENTANG ===== -->
+  <section id="tentang" class="about">
+    <div class="section-inner">
+      <p class="section-index reveal">tentang</p>
+      <div class="about-grid">
+        <p class="about-p reveal">
+          Mahasiswa Sistem Informasi Universitas Negeri Semarang dengan minat besar pada
+          jaringan komputer serta strategi marketing dan bisnis digital. Berpengalaman
+          dalam proyek akademik yang melibatkan perancangan database, pengembangan UI/UX,
+          dan integrasi sistem, sekaligus aktif mengasah keterampilan analisis bisnis dan
+          pemasaran digital.
+        </p>
+        <p class="about-p reveal">
+          Terbiasa bekerja dalam tim, menyusun dokumentasi teknis, serta menghubungkan
+          aspek teknologi dengan strategi bisnis untuk mendukung efisiensi organisasi.
+          Dengan semangat belajar yang tinggi, saya berkomitmen untuk terus mengembangkan
+          kemampuan teknis dan manajerial agar dapat memberikan kontribusi nyata dalam
+          dunia kerja.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJEK ===== -->
+  <section id="projek" class="projects">
+    <div class="section-inner">
+      <p class="section-index reveal">01 — projek</p>
+      <h2 class="section-title reveal">Hal-hal yang sudah dibangun</h2>
+
+      <div class="trace-list">
+        <svg class="trace-line" width="2" height="100%" viewBox="0 0 2 100" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="1" y1="0" x2="1" y2="100" />
+        </svg>
+
+        <article class="trace-item reveal">
+          <span class="trace-node"></span>
+          <div class="trace-content">
+            <div class="trace-head">
+              <h3>Resik.in</h3>
+              <span class="trace-tag">Manajemen Proyek · RPL</span>
+            </div>
+            <p>Platform digital penyedia jasa kebersihan kos, rumah, dan kontrakan dengan
+              harga terjangkau — solusi cepat dan terpercaya untuk mahasiswa, pekerja,
+              serta keluarga.</p>
+          </div>
+        </article>
+
+        <article class="trace-item reveal">
+          <span class="trace-node"></span>
+          <div class="trace-content">
+            <div class="trace-head">
+              <h3>Cheesecuit</h3>
+              <span class="trace-tag">Pengembangan Produk</span>
+            </div>
+            <p>Dessert inovatif hasil perpaduan cheesecake dan biskuit, dirancang untuk
+              menjadi produk yang unik, praktis, serta diminati mahasiswa dan masyarakat
+              umum.</p>
+          </div>
+        </article>
+
+        <article class="trace-item reveal">
+          <span class="trace-node"></span>
+          <div class="trace-content">
+            <div class="trace-head">
+              <h3>Draftify</h3>
+              <span class="trace-tag">Aplikasi · UI/UX</span>
+            </div>
+            <p>Aplikasi manajemen catatan dan draft tugas harian dengan desain minimalis,
+              fitur penyimpanan otomatis instan, serta navigasi yang responsif.</p>
+          </div>
+        </article>
+
+        <article class="trace-item reveal">
+          <span class="trace-node"></span>
+          <div class="trace-content">
+            <div class="trace-head">
+              <h3>NGGODA</h3>
+              <span class="trace-tag">UI/UX Research</span>
+            </div>
+            <p>Merancang UI/UX aplikasi "Nggoleh Dhahar" sebagai solusi pola makan sehat
+              mahasiswa — berkontribusi pada analisis kebutuhan, desain prototipe, dan
+              presentasi hasil proyek.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section id="resume" class="resume">
+    <div class="section-inner">
+      <p class="section-index reveal">02 — resume</p>
+      <h2 class="section-title reveal">Pengalaman &amp; pendidikan</h2>
+
+      <div class="resume-grid">
+        <div class="resume-col reveal">
+          <h3 class="resume-col-title">Pengalaman</h3>
+
+          <div class="resume-entry">
+            <span class="resume-year">2026</span>
+            <div>
+              <h4>Projek Manajer — Resik.in</h4>
+              <p class="resume-org">RPL, UNNES</p>
+              <ul>
+                <li>Menentukan visi, tujuan, timeline utama, serta target keberhasilan aplikasi Resik.in.</li>
+                <li>Memantau kemajuan pembuatan fitur, daily check-up progres, mengidentifikasi kendala teknis (mis. alur reservasi yang rumit), dan menyiapkan mitigasi solusinya.</li>
+                <li>Melakukan daily standup dan manual testing fitur yang sudah jadi.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <span class="resume-year">2023</span>
+            <div>
+              <h4>Staff Divisi Operasi Pemeliharaan dan Aset</h4>
+              <p class="resume-org">PT Indonesia Comnet Plus (Icon Plus) — Banyumanik, Semarang</p>
+              <ul>
+                <li>Penggambaran jaringan fiber optic pada aplikasi Amarta.</li>
+                <li>Mengerjakan laporan pekerjaan dokumen ISP dan OSP.</li>
+                <li>Revisi dokumen mitra terkait laporan pekerjaan ISP dan OSP yang tidak sesuai.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="resume-col reveal">
+          <h3 class="resume-col-title">Pendidikan</h3>
+
+          <div class="resume-entry">
+            <span class="resume-year">2024–2027</span>
+            <div>
+              <h4>Universitas Negeri Semarang</h4>
+              <p class="resume-org">S1 Sistem Informasi — Gunungpati, Semarang</p>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <span class="resume-year">2021–2024</span>
+            <div>
+              <h4>SMK Negeri 1 Juwiring</h4>
+              <p class="resume-org">Teknik Komputer dan Jaringan — Juwiring, Klaten</p>
+            </div>
+          </div>
+
+          <h3 class="resume-col-title resume-col-title-spaced">Keahlian &amp; keterampilan</h3>
+
+          <div class="skills-block">
+            <h4>Manajemen Data</h4>
+            <ul>
+              <li>Pemodelan basis data &amp; relasional (ERD, normalisasi, denormalisasi)</li>
+              <li>Bahasa kueri SQL (aggregate function, join operations, stored procedures, triggers)</li>
+              <li>Pengelolaan database (MySQL)</li>
+            </ul>
+          </div>
+          <div class="skills-block">
+            <h4>Ilmu Komputer</h4>
+            <ul>
+              <li>Dasar-dasar jaringan &amp; keamanan siber (model OSI, protokol jaringan, konfigurasi firewall)</li>
+              <li>UI/UX &amp; prototyping</li>
+              <li>Pengembangan &amp; rekayasa sistem</li>
+              <li>Arsitektur &amp; protokol jaringan</li>
+            </ul>
+          </div>
+          <div class="skills-block">
+            <h4>Riset</h4>
+            <ul>
+              <li>Analisis kebutuhan sistem &amp; root cause analysis (diagram fishbone)</li>
+              <li>Penulisan makalah akademik &amp; karya ilmiah</li>
+              <li>Analisis desain produk &amp; riset pasar produk kuliner</li>
+              <li>Analisis proses bisnis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAK ===== -->
+  <section id="kontak" class="contact">
+    <div class="section-inner">
+      <p class="section-index reveal">03 — kontak</p>
+      <h2 class="section-title reveal">Mari terhubung</h2>
+      <p class="contact-lede reveal">
+        Terbuka untuk diskusi proyek, kolaborasi, maupun peluang magang dan kerja.
+        Kirim pesan langsung, atau hubungi lewat kanal di bawah ini.
+      </p>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contact-form" name="kontak" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="kontak">
+          <div class="field">
+            <label for="name">Nama</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid">Kirim pesan</button>
+          <p class="form-note" id="form-note"></p>
+        </form>
+
+        <div class="contact-info reveal">
+          <a class="contact-info-item" href="tel:085643939116">
+            <span class="hero-meta-label">Telepon</span>
+            <span class="hero-meta-value">0856&#8209;4393&#8209;9116</span>
+          </a>
+          <a class="contact-info-item" href="mailto:yessyshafitri11@students.unnes.ac.id">
+            <span class="hero-meta-label">Email</span>
+            <span class="hero-meta-value">yessyshafitri11@students.unnes.ac.id</span>
+          </a>
+          <div class="contact-info-item">
+            <span class="hero-meta-label">Kanal lain</span>
+            <span class="hero-meta-value contact-social">
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <span>© <span id="year"></span> Yessy Shafitri</span>
+    <a href="#beranda">Kembali ke atas ↑</a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
